@@ -1,0 +1,33 @@
+name: many_quotes
+description: Project Safiq
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.2.1
+
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+
+  path_provider: ^2.1.2 
+  screenshot: ^3.0.0      
+  share_plus: ^7.2.2      
+  file_picker: ^8.0.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/logomq.png
